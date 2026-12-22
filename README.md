@@ -1,5 +1,7 @@
 ### Hi, I'm Anastasia
 
+[Русская версия](README.ru.md)
+
 Career changer (sports coaching and customer support, now data science). I'm looking for a **remote Junior Data Analyst / Data Scientist / ML Engineer** role. I like projects where the first question is "can I trust this number?"
 
 ## Featured
@@ -13,17 +15,18 @@ Career changer (sports coaching and customer support, now data science). I'm loo
 | Project | What it shows | Result | Stack |
 |---|---|---|---|
 | [product-analytics-sql-ab](https://github.com/nastkalugi3/product-analytics-sql-ab) | SQL analytics, an A/B-test workflow and the dashboard above | Late deliveries (6.79% of orders) go with an average review of 2.27 vs 4.29 on time. In the A/B data (13.98M users) the balance check caught that treatment depends on the features (8 of 8 categorical ones), so the effect's sign is robust but its size is not identifiable | SQL (DuckDB), Python, bootstrap, CUPED |
+| [criteo-uplift-targeting](https://github.com/nastkalugi3/criteo-uplift-targeting) | Who should get the message? Uplift models against a plain response model on a randomised experiment with 13.98M users; choices written down before training | With messages for 10% of users the uplift model finds 621 extra visits per 100,000 users vs 526 (+96, 95% CI 70–126). At 20% and 30% the two are tied, so the extra complexity pays off only on a small budget | LightGBM, S/T/X/DR-learners, Qini, bootstrap |
 | [kedo-employer-registry](https://github.com/nastkalugi3/kedo-employer-registry) | Registry of Russian employers with 2,000+ staff and their use of electronic HR documents (WEI Group case for Netology, stage 1): an open-data pipeline, source-linked evidence and a [live dashboard](https://datalens.yandex/cu1kv4i9oubwu) | 590 companies from tax open data and DaData (469 active). 11 of 18 target groups show adoption (61.1%, 95% CI 39–80%), a targeted pilot rather than a market share. Full scope estimated at 39–391 person-days. The pipeline re-runs offline: 71 tests, 29 outputs checked by SHA-256 | Python, pandas, DaData API, Yandex DataLens, GitHub Actions |
-| [forklift-market-forecast](https://github.com/nastkalugi3/forklift-market-forecast) | Quarterly market forecast for a manufacturer (Netology case), with a backtest | Honest result: a simple "repeat the last quarter" baseline beat my chosen model in the backtest (26.3% vs 29.2% error on the market), and the model over-forecast by 34% on average. So the plan advice takes the lower part of the interval | Python, ETS/ARX, Chronos-2 |
+| [rag-pdf-qa](https://github.com/nastkalugi3/rag-pdf-qa) | Ask a PDF a question, get an answer with its source passages; search quality measured on a test set | Hybrid search puts the right passage in the top 4 for 86% of 29 held-out questions (95% CI 72–97%) vs 34% for the first version. The gain over plain BM25 (76%) is not proven. Test questions were drafted with AI and not yet reviewed by a person; answer quality is not measured | ChromaDB, E5 embeddings, BM25, Streamlit, Docker, CI |
 | [customer-churn-api](https://github.com/nastkalugi3/customer-churn-api) | A churn model served as a tested, containerized API | ROC-AUC 0.867 on hold-out and 0.867 ± 0.006 on 5-fold CV. A solid baseline: threshold not tuned, one model family | scikit-learn, FastAPI, Docker, pytest, CI |
+| [forklift-market-forecast](https://github.com/nastkalugi3/forklift-market-forecast) | Quarterly market forecast for a manufacturer (Netology case), with a backtest | Honest result: a simple "repeat the last quarter" baseline beat my chosen model in the backtest (26.3% vs 29.2% error on the market), and the model over-forecast by 34% on average. So the plan advice takes the lower part of the interval | Python, ETS/ARX, Chronos-2 |
 | RSNA Knee MRI (Kaggle, 2026, code not published yet) | Multilabel knee MRI abnormality detection: patient-level validation, labels built from radiology reports | My own model: private leaderboard AUC 0.918. Best submission, an ensemble of other participants' public models: 0.942, rank 1839 of 6299. The 1st place scored 0.960 | PyTorch, timm, 2.5D models |
 | [kaggle-playground-s6e9](https://github.com/nastkalugi3/kaggle-playground-s6e9) | Tabular competition: leak-free target encoding and a rank blend of GBDT models and TabM | Private LB 0.94504, rank 1236 of 3575 (top 35%) | CatBoost, XGBoost, LightGBM |
-| [rag-pdf-qa](https://github.com/nastkalugi3/rag-pdf-qa) | Ask a PDF a question, get an answer with its source passages | 11 offline tests pass. I have not measured retrieval quality yet; the README says so | ChromaDB, Streamlit, Docker |
 | [claude-agent-team](https://github.com/nastkalugi3/claude-agent-team) | A multi-agent setup on Claude Code: 18 agents and a conductor, with separate checkers for code, facts and plans | In a real run, independent review caught a future-data leak in a backtest before publication | Claude Code |
 
 ## Skills
 
-**Python** (pandas, NumPy, scikit-learn, PyTorch) · **SQL** (CTEs, window functions, cohorts) · **A/B testing** (power, SRM, bootstrap, CUPED) · **ML** (gradient boosting, time series, leak-free validation) · **LLM** (RAG) · **Engineering** (FastAPI, Docker, pytest, GitHub Actions, Git)
+**Python** (pandas, NumPy, scikit-learn, PyTorch) · **SQL** (CTEs, window functions, cohorts) · **A/B testing** (power, SRM, bootstrap, CUPED, uplift modelling) · **ML** (gradient boosting, time series, leak-free validation) · **LLM** (RAG, retrieval evaluation) · **Engineering** (FastAPI, Docker, pytest, GitHub Actions, Git)
 
 ## Currently
 
