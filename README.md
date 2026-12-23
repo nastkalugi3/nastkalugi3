@@ -14,6 +14,7 @@ Career changer (sports coaching and customer support, now data science). I'm loo
 
 | Project | What it shows | Result | Stack |
 |---|---|---|---|
+| [clickhouse-product-analytics](https://github.com/nastkalugi3/clickhouse-product-analytics) | Why did revenue change? A small warehouse over 885k real store events: daily loading, tested models, metric alerts and a Superset dashboard | All of January's +88% revenue came from video cards; the rest of the shop did not grow (−1%, 95% CI −9% to +9%). A 28% audience drop was flagged on its first day. A plain sum of purchases overstates revenue by 29% because baskets are sent repeatedly | ClickHouse, dbt, Airflow, Superset, Docker, CI |
 | [product-analytics-sql-ab](https://github.com/nastkalugi3/product-analytics-sql-ab) | SQL analytics, an A/B-test workflow and the dashboard above | Late deliveries (6.79% of orders) go with an average review of 2.27 vs 4.29 on time. In the A/B data (13.98M users) the balance check caught that treatment depends on the features (8 of 8 categorical ones), so the effect's sign is robust but its size is not identifiable | SQL (DuckDB), Python, bootstrap, CUPED |
 | [criteo-uplift-targeting](https://github.com/nastkalugi3/criteo-uplift-targeting) | Who should get the message? Uplift models against a plain response model on a randomised experiment with 13.98M users; choices written down before training | With messages for 10% of users the uplift model finds 621 extra visits per 100,000 users vs 526 (+96, 95% CI 70–126). At 20% and 30% the two are tied, so the extra complexity pays off only on a small budget | LightGBM, S/T/X/DR-learners, Qini, bootstrap |
 | [kedo-employer-registry](https://github.com/nastkalugi3/kedo-employer-registry) | Registry of Russian employers with 2,000+ staff and their use of electronic HR documents (WEI Group case for Netology, stage 1): an open-data pipeline, source-linked evidence and a [live dashboard](https://datalens.yandex/cu1kv4i9oubwu) | 590 companies from tax open data and DaData (469 active). 11 of 18 target groups show adoption (61.1%, 95% CI 39–80%), a targeted pilot rather than a market share. Full scope estimated at 39–391 person-days. The pipeline re-runs offline: 71 tests, 29 outputs checked by SHA-256 | Python, pandas, DaData API, Yandex DataLens, GitHub Actions |
@@ -26,7 +27,7 @@ Career changer (sports coaching and customer support, now data science). I'm loo
 
 ## Skills
 
-**Python** (pandas, NumPy, scikit-learn, PyTorch) · **SQL** (CTEs, window functions, cohorts) · **A/B testing** (power, SRM, bootstrap, CUPED, uplift modelling) · **ML** (gradient boosting, time series, leak-free validation) · **LLM** (RAG, retrieval evaluation) · **Engineering** (FastAPI, Docker, pytest, GitHub Actions, Git)
+**Python** (pandas, NumPy, scikit-learn, PyTorch) · **SQL** (CTEs, window functions, cohorts) · **Data stack** (ClickHouse, dbt, Airflow, Superset) · **A/B testing** (power, SRM, bootstrap, CUPED, uplift modelling) · **ML** (gradient boosting, time series, leak-free validation) · **LLM** (RAG, retrieval evaluation) · **Engineering** (FastAPI, Docker, pytest, GitHub Actions, Git)
 
 ## Currently
 
